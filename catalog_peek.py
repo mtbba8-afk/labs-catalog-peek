@@ -1,5 +1,5 @@
-#!/usr/bin/env python3
-"""shopify-catalog-peek: read any Shopify store's public catalog.
+"""labs-catalog-peek: read a Shopify store's public catalog.
+"""labs-catalog-peek: read any Shopify store's public catalog.
 
 Shopify stores expose their published products at /products.json unless the
 owner turns it off. This script pages through that feed and writes a CSV or
@@ -23,7 +23,7 @@ import urllib.request
 from urllib.parse import urlparse
 
 __version__ = "0.1.0"
-UA = f"shopify-catalog-peek/{__version__} (+https://github.com/tounkara-group/shopify-catalog-peek)"
+UA = f"labs-catalog-peek/{__version__} (+https://github.com/tounkara-group/labs-catalog-peek)"
 PAGE_SIZE = 250  # Shopify's maximum for /products.json
 
 

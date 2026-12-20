@@ -1,6 +1,6 @@
-# shopify-catalog-peek
+# labs-catalog-peek
 
-Read any Shopify store's public catalog from the command line. One Python file, no dependencies.
+Read a Shopify store's public catalog from the command line. One Python file, no dependencies.
 
 Most Shopify stores publish their live products at `/products.json`. This tool pages through that feed and gives you a clean CSV or Markdown table:
 
