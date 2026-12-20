@@ -35,7 +35,7 @@ Be polite: keep the delay on, and don't hammer a store.
 
 ## Where it came from
 
-This is the catalog reader from Kit 01: Product Spy by [Tounkara Labs](https://tounkaralabs.com/), released on its own. The full kit adds Meta Ad Library search and ranks product ideas with a local model on your own computer. It's a one-time purchase.
+A free companion to Kit 01: Product Spy by [Tounkara Labs](https://tounkaralabs.com/). The kit adds Meta Ad Library search and ranks product ideas with a local model on your own computer. It's a one-time purchase.
 
 ## License
 
