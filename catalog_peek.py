@@ -1,5 +1,5 @@
+#!/usr/bin/env python3
 """labs-catalog-peek: read a Shopify store's public catalog.
-"""labs-catalog-peek: read any Shopify store's public catalog.
 
 Shopify stores expose their published products at /products.json unless the
 owner turns it off. This script pages through that feed and writes a CSV or
